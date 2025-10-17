@@ -1,0 +1,5 @@
+//short comment
+/*
+long
+comment
+*/
