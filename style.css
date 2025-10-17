@@ -2,7 +2,11 @@
 *{
     margin:0px;
     padding:0px;
+    font-family:Arial, Helvetica, sans-serif;
 }
 h1{
-    color:blue;
+    color: #a00;
+}
+img{
+    border-radius:40px;
 }
